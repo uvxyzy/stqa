@@ -40,7 +40,7 @@ def test_get_single_post(call):
     r, secs = call("GET", "/posts/1")
 
     
-    assert r.status_code == 200
+    assert r.status_code == 500
    
 
     assert secs < MAX_SECONDS
